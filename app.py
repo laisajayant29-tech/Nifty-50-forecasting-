@@ -4,9 +4,6 @@ import numpy as np
 import plotly.graph_objects as go
 from pathlib import Path
 
-from src.data_utils import load_or_download_data, prepare_weekly_series
-from src.forecasting import run_all_models
-
 st.set_page_config(page_title="NIFTY 50 Forecast Lab", page_icon="📈", layout="wide")
 
 st.title("📈 NIFTY 50 Time-Series Forecasting Lab")
